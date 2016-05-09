@@ -1,5 +1,5 @@
 ## Courses offered at other universities and organizations
-* Code School
+* [[Code School|Code School]]
 * Coursera Online Courses
 * Duke, via Coursera
 * EMC2 - DATA SCIENCE AND BIG DATA ANALYTICS
