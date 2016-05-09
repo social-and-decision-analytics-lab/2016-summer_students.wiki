@@ -1,4 +1,3 @@
-# Big Data, Data Analytics, Data Science, Statistics, Data Wrangling
 ## Courses offered at other universities and organizations
 * Code School
 * Coursera Online Courses
