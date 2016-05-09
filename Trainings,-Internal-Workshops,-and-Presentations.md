@@ -14,6 +14,6 @@
 * The University of Edinburgh via Coursera - Introduction to Philosophy
 * WSS Short Course
 
-# Articles of Interest
+## Articles of Interest
 * Forbes Article: 3 Steps To Identify The Analytics Training You Need
 * Information Week Article
