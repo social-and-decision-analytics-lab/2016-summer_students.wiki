@@ -2,4 +2,4 @@
 
 # Projects
 
-# Big Data Science Workshops, Online Training, and Other
+# Trainings, Internal Workshops, and Presentations
