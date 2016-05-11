@@ -59,7 +59,7 @@
 * ASA Webinar: Enhancing the Value of Qualitative Research Using the Total Quality Framework (1-3)
 
 **Fri, June 10**
-* Intro to GIS (Gizem)
+* Intro to GIS (Daniel)
 
 ## Week 4
 **Mon, June 13**
