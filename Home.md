@@ -1,5 +1,7 @@
 # Summer Schedule
 
+* [[Calendar|Calendar]]
+
 # Projects
 ## Group Projects
 * [[Arlington County Open Data Portal|Arlington County Open Data Portal]]
