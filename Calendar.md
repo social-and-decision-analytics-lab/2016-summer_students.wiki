@@ -140,7 +140,7 @@
 **Wed, July 20**
 
 **Thurs, July 21**
-* Group Project #2: Social Cohesion
+* Presentation of Group Project #2: Social Cohesion
 
 **Fri, July 22**
 
