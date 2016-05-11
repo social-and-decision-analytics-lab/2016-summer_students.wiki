@@ -50,7 +50,7 @@
 
 **Tues, June 7**
 * External Seminar Speaker: George Percivall (11-12)
-* Vicki Brownbag on exploratory data analysis (1pm)
+* Vicki Brownbag on exploratory data analysis (2pm)
 
 **Wed, June 8**
 * PostgreSQL (Aaron)
