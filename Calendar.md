@@ -2,8 +2,8 @@
 **Mon, May 23**
 * Human Resources and IT
 
-**Tues, May 24**
-* SDAL introduction
+**Tues, May 24** (Team Room)
+* SDAL introduction (Sallie)
 * Projects overview (Katie, Gizem, Vicki, and Josh)
 * Assignment of mentors
 * Monitor Hearings on the Hill and select 1-2 hearings to attend over the summer
