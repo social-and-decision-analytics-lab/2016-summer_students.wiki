@@ -36,7 +36,7 @@
 **Thurs, June 2**
 * Assignments due
 * Work on Group Project #1: Arlington Data Portal Website
-* Introduce Group Project #2: Social Cohesion 
+* Introduce Group Project #2: Social Cohesion (Katie, Stephanie, Gizem)
 
 **Fri, June 3**
 * American Community Survey (Katie, Josh, Bianica)
