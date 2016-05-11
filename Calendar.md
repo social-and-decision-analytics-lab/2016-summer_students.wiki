@@ -8,6 +8,7 @@
 * Assignment of mentors
 * Monitor Hearings on the Hill and select 1-2 hearings to attend over the summer
 * Start on Group Project #1: Arlington Data Portal Website (Stephanie)
+* Special Meeting: Counting Employment in Arlington County (2-3:30)
 
 **Wed, May 25**
 * Introduction to Data Science (Daniel)
