@@ -23,3 +23,7 @@
 * [[Code School|Code School]]
 * [[Coursera|Coursera Online Courses]]
 * [[EMC2 DATA SCIENCE AND BIG DATA ANALYTICS|EMC2 DATA SCIENCE AND BIG DATA ANALYTICS]]
+
+# Required Readings
+
+* [[Readings|Readings]]
