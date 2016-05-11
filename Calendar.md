@@ -95,7 +95,6 @@
 **Mon, June 27**
 
 **Tues, June 28**
-* Bianica Brownbag on agent-based modeling
 
 **Wed, June 29**
 
@@ -114,6 +113,7 @@
 * Bayesian Reading Group (12-1)
 
 **Thurs, July 7**
+* Bianica Brownbag on agent-based modeling (12-1pm)
 * Group Project #2: Social Cohesion
 
 **Fri, July 8**
