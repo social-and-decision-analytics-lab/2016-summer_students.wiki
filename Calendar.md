@@ -6,7 +6,7 @@
 * SDAL introduction
 * Projects overview
 * Assignment of mentors
-* Monitor hearings on the hill and select 1-2 hearings to attend over the summer
+* Monitor Hearings on the Hill and select 1-2 hearings to attend over the summer
 * Start on Group Project #1: Arlington Data Portal Website
 
 **Wed, May 25**
