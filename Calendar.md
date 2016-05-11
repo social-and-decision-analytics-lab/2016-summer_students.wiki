@@ -35,7 +35,8 @@
 
 **Thurs, June 2**
 * Assignments due
-* Group Project #2: Social Cohesion
+* Work on Group Project #1: Arlington Data Portal Website
+* Introduce Group Project #2: Social Cohesion 
 
 **Fri, June 3**
 * American Community Survey (Katie, Josh, Bianica)
@@ -54,7 +55,7 @@
 * Intro to Git (Daniel)
 
 **Thurs, June 9**
-* Group Project #2: Social Cohesion
+* Group Project #1: Report on Findings 
 * ASA Webinar: Enhancing the Value of Qualitative Research Using the Total Quality Framework (1-3)
 
 **Fri, June 10**
