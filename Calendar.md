@@ -2,7 +2,7 @@
 **Mon, May 23**
 * Human Resources and IT
 
-**Tues, May 24** (Team Room)
+**Tues, May 24** (3-024 Room)
 * SDAL introduction (Sallie)
 * Projects overview (Katie, Gizem, Vicki, and Josh)
 * Assignment of mentors
