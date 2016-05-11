@@ -21,12 +21,14 @@
 
 **Fri, May 27**
 * External Seminar Speaker: Dipak Dey (10-11am)
+* Introduction to R and Fixing data in R (Daniel)
 
 ## Week 2
 **Mon, May 30 - Memorial Day**
 
 **Tues, May 31**
 * Sallie Brownbag on Ethics
+* Analyzing Data in R (Daniel)
 
 **Wed, June 1**
 * NAS Administrative Data Workshop (all day)
@@ -36,22 +38,27 @@
 * Group Project #2: Social Cohesion
 
 **Fri, June 3**
+* American Community Survey (Katie, Josh, Bianica)
 
 ## Week 3
 **Mon, June 6**
 * Bayesian Reading Group (12-1)
+* Analyzing and reporting data with R (Daniel)
 
 **Tues, June 7**
 * External Seminar Speaker: George Percivall (11-12)
 * Vicki Brownbag on exploratory data analysis (1pm)
 
 **Wed, June 8**
+* PostgreSQL (Aaron)
+* Intro to Git (Daniel)
 
 **Thurs, June 9**
 * Group Project #2: Social Cohesion
 * ASA Webinar: Enhancing the Value of Qualitative Research Using the Total Quality Framework (1-3)
 
 **Fri, June 10**
+* Intro to GIS (Gizem)
 
 ## Week 4
 **Mon, June 13**
