@@ -20,4 +20,4 @@
 
 # Required Readings
 
-* 2016-summer_students/Capacity to Produce Evidence.pdf
+* 
