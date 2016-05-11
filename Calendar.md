@@ -27,7 +27,7 @@
 **Mon, May 30 - Memorial Day**
 
 **Tues, May 31**
-* Sallie Brownbag on Ethics
+* Sallie and Gizem Brownbag on Ethics
 * Analyzing Data in R (Daniel)
 
 **Wed, June 1**
