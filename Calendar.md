@@ -6,6 +6,7 @@
 * SDAL introduction
 * Projects overview
 * Assignment of mentors
+* Monitor hearings on the hill and select 1-2 hearings to attend over the summer
 * Start on Group Project #1: Arlington Data Portal Website
 
 **Wed, May 25**
@@ -109,7 +110,7 @@
 * Gizem Brownbag on social and economic networks
 
 **Wed, July 6**
-*Bayesian Reading Group (12-1)
+* Bayesian Reading Group (12-1)
 
 **Thurs, July 7**
 * Group Project #2: Social Cohesion
