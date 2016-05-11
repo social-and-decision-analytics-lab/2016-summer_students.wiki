@@ -20,4 +20,4 @@
 
 # Required Readings
 
-* [[Readings|Readings]]
+* 
