@@ -152,6 +152,6 @@
 **Wed, July 27**
 
 **Thurs, July 28**
-* Final Poster Presentations
 
 **Fri, July 29**
+* Final Poster Presentations (Rm 3-024)
