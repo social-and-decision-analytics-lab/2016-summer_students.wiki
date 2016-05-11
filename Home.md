@@ -20,4 +20,4 @@
 
 # Required Readings
 
-*Capacity to Produce Evidence.pdf
+
