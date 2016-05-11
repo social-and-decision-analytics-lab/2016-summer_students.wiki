@@ -4,10 +4,10 @@
 
 **Tues, May 24**
 * SDAL introduction
-* Projects overview (Katie, Gizem, Stephanie, Vicki, and Josh)
+* Projects overview (Katie, Gizem, Vicki, and Josh)
 * Assignment of mentors
 * Monitor Hearings on the Hill and select 1-2 hearings to attend over the summer
-* Start on Group Project #1: Arlington Data Portal Website
+* Start on Group Project #1: Arlington Data Portal Website (Stephanie)
 
 **Wed, May 25**
 * Introduction to Data Science (Daniel)
