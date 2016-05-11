@@ -9,13 +9,14 @@
 * Start on Group Project #1: Arlington Data Portal Website
 
 **Wed, May 25**
-* Introduction to the SDAL Data System (Daniel)
-* Introduction to Bash (Daniel)
+* Introduction to Data Science (Daniel)
+* Introduction to Bash and our servers (Daniel)
 * Introduction to Latex (Emily)
   * Assignment
 
 **Thurs, May 26**
-* Training in Statistical Methods (Josh)
+* Group Project #1: Arlington Data Portal Website
+* Exploratory data analysis and visualization (Josh)
   * Assignment
 
 **Fri, May 27**
@@ -25,11 +26,14 @@
 **Mon, May 30 - Memorial Day**
 
 **Tues, May 31**
+* Sallie Brownbag on Ethics
 
 **Wed, June 1**
 * NAS Administrative Data Workshop (all day)
 
 **Thurs, June 2**
+* Assignments due
+* Group Project #2: Social Cohesion
 
 **Fri, June 3**
 
@@ -39,11 +43,12 @@
 
 **Tues, June 7**
 * External Seminar Speaker: George Percivall (11-12)
-* Vicki Brownbag (1pm)
+* Vicki Brownbag on exploratory data analysis (1pm)
 
 **Wed, June 8**
 
 **Thurs, June 9**
+* Group Project #2: Social Cohesion
 * ASA Webinar: Enhancing the Value of Qualitative Research Using the Total Quality Framework (1-3)
 
 **Fri, June 10**
@@ -52,22 +57,27 @@
 **Mon, June 13**
 
 **Tues, June 14**
+* Katie Brownbag on qualitative analysis
 
 **Wed, June 15**
 
 **Thurs, June 16**
+* Group Project #2: Social Cohesion
 
 **Fri, June 17**
 
 ## Week 5
 **Mon, June 20**
+* Optional Supreme Court Justices Mock Trial (7:30pm)
 
 **Tues, June 21**
+* Stephanie Brownbag on public policy
 
 **Wed, June 22**
 
 **Thurs, June 23**
 * Miron Brownbag
+* Group Project #2: Social Cohesion
 
 **Fri, June 24**
 
@@ -75,11 +85,12 @@
 **Mon, June 27**
 
 **Tues, June 28**
+* Bianica Brownbag on agent-based modeling
 
 **Wed, June 29**
 
 **Thurs, June 30**
-* Mini presentations to fellow summer students
+* Interim student presentations on projects 
 
 **Fri, July 1**
 
@@ -87,11 +98,13 @@
 **Mon, July 4 - Fourth of July**
 
 **Tues, July 5**
+* Gizem Brownbag on social and economic networks
 
 **Wed, July 6**
 *Bayesian Reading Group (12-1)
 
 **Thurs, July 7**
+* Group Project #2: Social Cohesion
 
 **Fri, July 8**
 
@@ -100,11 +113,13 @@
 * External Speaker Seminar
 
 **Tues, July 12**
+* Dave Brownbag on Bayesian statistics
 
 **Wed, July 13**
 
 **Thurs, July 14**
 * ASA Webinar: Enabling Reproducibility in Statistical Analyses Using R Markdown (11-12:30)
+* Group Project #2: Social Cohesion
 
 **Fri, July 15**
 
@@ -112,10 +127,12 @@
 **Mon, July 18**
 
 **Tues, July 19**
+* Mark Brownbag on cognitive modeling
 
 **Wed, July 20**
 
 **Thurs, July 21**
+* Group Project #2: Social Cohesion
 
 **Fri, July 22**
 
@@ -127,5 +144,6 @@
 **Wed, July 27**
 
 **Thurs, July 28**
+* Final Poster Presentations
 
 **Fri, July 29**
