@@ -19,5 +19,5 @@
 * [[Department of Defense Social Media|Department of Defense Social Media]]
 
 # Required Readings
-
+* https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Keller_2012.pdf
 
