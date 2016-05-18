@@ -1,3 +1,6 @@
+# Overview of Data Science for the Public Good Program
+* [[Overview|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Overview%20of%20DSPG%20Program%20for%20wiki.docx]]
+
 # Summer Schedule
 
 * [[Calendar|Calendar]]
