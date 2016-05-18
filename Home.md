@@ -19,5 +19,5 @@
 * [[Department of Defense Social Media|Department of Defense Social Media]]
 
 # Required Readings
-* https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Keller_2012.pdf
+* [[Keller (2012) Big Data and City Living - What can it do for us?| https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Keller_2012.pdf]]
 
