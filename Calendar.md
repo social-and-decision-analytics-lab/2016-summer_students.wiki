@@ -11,10 +11,9 @@
 * Special Meeting: Counting Employment in Arlington County (2-3:30)
 
 **Wed, May 25**
-* Introduction to Data Science (Daniel)
-* Introduction to Bash and our servers (Daniel)
-* Introduction to Latex (Emily)
+* Introduction to Latex (Emily) (9-10am)
   * Assignment
+* Introduction to Data Science, Bach and our servers (Daniel) (1-4pm)
 
 **Thurs, May 26**
 * Group Project #1: Arlington Data Portal Website
@@ -79,6 +78,11 @@
 ## Week 5
 **Mon, June 20**
 * Optional Supreme Court Justices Mock Trial (7:30pm)
+   * The Trial of Winston vs. Oceania-1984 (see notes below)
+   * Sidney Harman Hall, 610 F Street, NW, Washington, DC 20004 (Go to Seats: Row FF Seat 10; Row FF Seat 12; Row FF Seat 14; Row FF Seat 16; Row FF Seat 2; Row FF Seat 4; Row FF Seat 6; Row FF Seat 8
+   * Featuring: Justice Ruth Bader Ginsburg, Supreme Court of the United States, presiding ; Justice Stephen G. Breyer, Supreme Court of the United States;  Judge David S. Tatel, United States Court of Appeals for the D.C. Circuit; Judge Brett M. Kavanaugh, United States Court of Appeals for the D.C. Circuit;  Judge Patricia A. Millett, United States Court of Appeals for the D.C. Circuit 
+   * 1984 Book Summary. Winston Smith is a member of the Outer Party. He works in the Records Department in the Ministry of Truth, rewriting and distorting history. To escape Big Brother's tyranny, at least inside his own mind, Winston begins a diary — an act punishable by death.
+   * Also see https://en.wikipedia.org <http://en.wikipedia.org/>/wiki/Nineteen_Eighty-Four
 
 **Tues, June 21**
 * Stephanie Brownbag on public policy
