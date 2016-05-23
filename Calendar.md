@@ -68,7 +68,14 @@
 * Katie Brownbag on qualitative analysis
 
 **Wed, June 15**
-* Optional APPAM student brownbag
+* Optional APPAM student brownbag (5:30-7:30pm)
+   * The Public Professor: How to Use your Research to Change the World; Discussion and networking reception with author M.V. Lee Badgett
+   * Dr. Badgett, author of The Public Professor: How to Use your Research to Change the World, is a policy
+analyst and public intellectual with more than 25 years of experience connecting cutting-edge research with
+policymakers and the public. Dr. Badgett will offer scholars strategies to use their ideas, research, and
+knowledge to impact the policy world. 
+   * Location: 1666 K Street NW, Suite 1100; Washington, DC 20006 (Closest Metro Station: Farragut North and Farragut West)
+   * See link: https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/APPAM%20AcademyHealth%20Book%20Event.pdf
 
 **Thurs, June 16**
 * Group Project #2: Social Cohesion
