@@ -3,11 +3,10 @@
 * Human Resources and IT
 
 **Tues, May 24** (3-024 Room)
-* SDAL introduction (Sallie)
-* Projects overview (Katie, Gizem, Vicki, and Josh)
+* Projects overview (Katie, Gizem, Vicki, and Josh) (9-11)
 * Assignment of mentors
 * Monitor Hearings on the Hill and select 1-2 hearings to attend over the summer
-* Start on Group Project #1: Arlington Data Portal Website (Stephanie)
+* Start on Group Project #1: Arlington Data Portal Website (Stephanie) (1-2)
 * Special Meeting: Counting Employment in Arlington County (2-3:30)
 
 **Wed, May 25**
@@ -69,6 +68,7 @@
 * Katie Brownbag on qualitative analysis
 
 **Wed, June 15**
+* Optional APPAM student brownbag
 
 **Thurs, June 16**
 * Group Project #2: Social Cohesion
