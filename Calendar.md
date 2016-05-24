@@ -12,7 +12,7 @@
 **Wed, May 25**
 * Introduction to Latex (Emily) (9-10am)
   * Assignment
-* Introduction to Data Science, Bach and our servers (Daniel) (1-4pm)
+* Introduction to Data Science, Bash and our servers (Daniel) (1-4pm)
 
 **Thurs, May 26**
 * Group Project #1: Arlington Data Portal Website
