@@ -22,8 +22,7 @@
 * [[Department of Defense Social Media|Department of Defense Social Media]]
 
 # Required Readings
-* [[Keller (2012) Big Data and City Living - What can it do for us?| https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Keller_2012.pdf]]
-* [[Evidence Policy Making Act|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Evidence%20Policy%20Making%20Act.pdf]]
-* [[Pollock (2016) Urban Physics|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Pollock_2016.pdf]]
-* [[Building the Capacity to Produce and Use Evidence|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/Capacity%20to%20Produce%20Evidence.pdf]]
-
+* [[Keller (2012) Big Data and City Living - What can it do for us?| https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/papers/Keller_2012.pdf]]
+* [[Evidence Policy Making Act|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/papers/Evidence%20Policy%20Making%20Act.pdf]]
+* [[Pollock (2016) Urban Physics|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/papers/Pollock_2016.pdf]]
+* [[Building the Capacity to Produce and Use Evidence|https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/papers/Capacity%20to%20Produce%20Evidence.pdf]]
