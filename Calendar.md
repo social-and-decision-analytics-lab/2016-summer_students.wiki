@@ -75,7 +75,7 @@ analyst and public intellectual with more than 25 years of experience connecting
 policymakers and the public. Dr. Badgett will offer scholars strategies to use their ideas, research, and
 knowledge to impact the policy world. 
    * Location: 1666 K Street NW, Suite 1100; Washington, DC 20006 (Closest Metro Station: Farragut North and Farragut West)
-   * See link: https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/APPAM%20AcademyHealth%20Book%20Event.pdf
+   * See link: https://github.com/social-and-decision-analytics-lab/2016-summer_students/raw/master/papers/APPAM%20AcademyHealth%20Book%20Event.pdf
 
 **Thurs, June 16**
 * Group Project #2: Social Cohesion
@@ -89,7 +89,7 @@ knowledge to impact the policy world.
    * Sidney Harman Hall, 610 F Street, NW, Washington, DC 20004 (Go to Seats: Row FF Seat 10; Row FF Seat 12; Row FF Seat 14; Row FF Seat 16; Row FF Seat 2; Row FF Seat 4; Row FF Seat 6; Row FF Seat 8
    * Featuring: Justice Ruth Bader Ginsburg, Supreme Court of the United States, presiding ; Justice Stephen G. Breyer, Supreme Court of the United States;  Judge David S. Tatel, United States Court of Appeals for the D.C. Circuit; Judge Brett M. Kavanaugh, United States Court of Appeals for the D.C. Circuit;  Judge Patricia A. Millett, United States Court of Appeals for the D.C. Circuit 
    * 1984 Book Summary. Winston Smith is a member of the Outer Party. He works in the Records Department in the Ministry of Truth, rewriting and distorting history. To escape Big Brother's tyranny, at least inside his own mind, Winston begins a diary — an act punishable by death.
-   * Also see https://en.wikipedia.org <http://en.wikipedia.org/>/wiki/Nineteen_Eighty-Four
+   * Also see <https://en.wikipedia.org/wiki/Nineteen_Eighty-Four>
 
 **Tues, June 21**
 * Stephanie Brownbag on public policy
